@@ -1,0 +1,50 @@
+{
+    "users": [
+        {
+            "email": "veersingh16400@gmail.com",
+            "password": "6398749375",
+            "role": "user",
+            "status": "active",
+            "customer_id": 1
+        },
+        {
+            "email": "asd",
+            "password": "123",
+            "role": "user",
+            "status": "active",
+            "customer_id": 2
+        },
+        {
+            "email": "veer",
+            "password": "12345",
+            "role": "user",
+            "status": "active",
+            "customer_id": 3
+        },
+        {
+            "id": 1,
+            "name": "Virendra"
+        },
+        {
+            "email": "abcd",
+            "password": "12345",
+            "role": "user",
+            "status": "active",
+            "customer_id": 1
+        },
+        {
+            "customer_id": 2,
+            "email": "veersingh",
+            "password": "$2b$12$yr9kwcS.YFL.lL.iT1vFVuyXmywoVl2nIBTF3m6FhEG/RsSmfSQpG",
+            "role": "user",
+            "status": "active"
+        },
+        {
+            "customer_id": 4,
+            "email": "husainmdgaji10@gmail.com",
+            "password": "$2b$12$SUk.4iTFfUbvLKJ3P0./TuMukB5r41DCsq2xSKVEPyllegj6GrLXm",
+            "role": "user",
+            "status": "active"
+        }
+    ]
+}

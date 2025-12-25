@@ -1,0 +1,179 @@
+{
+  "products": [
+    { "id": 1, "name": "Apple iPhone 14", "category": "mobile", "price": 69999, "brand": "Apple", "stock": 25 },
+    { "id": 2, "name": "Samsung Galaxy S23", "category": "mobile", "price": 74999, "brand": "Samsung", "stock": 30 },
+    { "id": 3, "name": "OnePlus Nord CE 3", "category": "mobile", "price": 24999, "brand": "OnePlus", "stock": 45 },
+    { "id": 4, "name": "Xiaomi Redmi Note 12", "category": "mobile", "price": 17999, "brand": "Xiaomi", "stock": 60 },
+
+    { "id": 5, "name": "Apple MacBook Air M1", "category": "laptop", "price": 89999, "brand": "Apple", "stock": 15 },
+    { "id": 6, "name": "Dell Inspiron 15", "category": "laptop", "price": 58999, "brand": "Dell", "stock": 20 },
+    { "id": 7, "name": "HP Pavilion x360", "category": "laptop", "price": 64999, "brand": "HP", "stock": 18 },
+    { "id": 8, "name": "Lenovo ThinkPad E14", "category": "laptop", "price": 71999, "brand": "Lenovo", "stock": 22 },
+
+    { "id": 9, "name": "Apple AirPods 2nd Gen", "category": "accessories", "price": 12999, "brand": "Apple", "stock": 40 },
+    { "id": 10, "name": "Apple AirPods Pro", "category": "accessories", "price": 24999, "brand": "Apple", "stock": 12 },
+    { "id": 11, "name": "Boat Rockerz 450", "category": "accessories", "price": 1499, "brand": "Boat", "stock": 80 },
+    { "id": 12, "name": "JBL Flip 5 Speaker", "category": "electronics", "price": 8999, "brand": "JBL", "stock": 35 },
+
+    { "id": 13, "name": "Sony Bravia 55 Smart TV", "category": "electronics", "price": 57999, "brand": "Sony", "stock": 10 },
+    { "id": 14, "name": "LG 7kg Front Load Washing Machine", "category": "electronics", "price": 32999, "brand": "LG", "stock": 14 },
+
+    { "id": 15, "name": "Nike Revolution 6 Shoes", "category": "footwear", "price": 3999, "brand": "Nike", "stock": 55 },
+    { "id": 16, "name": "Adidas Ultraboost", "category": "footwear", "price": 11999, "brand": "Adidas", "stock": 20 },
+    { "id": 17, "name": "Puma Casual Sneakers", "category": "footwear", "price": 4999, "brand": "Puma", "stock": 33 },
+
+    { "id": 18, "name": "Levi's Men's Jeans", "category": "fashion", "price": 2999, "brand": "Levi's", "stock": 70 },
+    { "id": 19, "name": "Roadster Cotton T-Shirt", "category": "fashion", "price": 899, "brand": "Roadster", "stock": 120 },
+    { "id": 20, "name": "H&M Denim Jacket", "category": "fashion", "price": 3499, "brand": "H&M", "stock": 25 },
+
+    { "id": 21, "name": "Philips Mixer Grinder", "category": "kitchen", "price": 3299, "brand": "Philips", "stock": 40 },
+    { "id": 22, "name": "Prestige Pressure Cooker 5L", "category": "kitchen", "price": 2499, "brand": "Prestige", "stock": 50 },
+
+    { "id": 23, "name": "Wakefit Double Bedsheet", "category": "home", "price": 1299, "brand": "Wakefit", "stock": 65 },
+    { "id": 24, "name": "IKEA Wall Clock", "category": "home", "price": 999, "brand": "IKEA", "stock": 75 },
+
+    { "id": 25, "name": "Cosco Football Size 5", "category": "sports", "price": 1199, "brand": "Cosco", "stock": 45 },
+    { "id": 26, "name": "Yonex Badminton Racket", "category": "sports", "price": 1899, "brand": "Yonex", "stock": 28 },
+
+    { "id": 27, "name": "Python Programming Book", "category": "books", "price": 699, "brand": "Pearson", "stock": 90 },
+    { "id": 28, "name": "Data Structures Using C++", "category": "books", "price": 799, "brand": "McGraw Hill", "stock": 60 },
+
+    { "id": 29, "name": "Realme Smart Watch S", "category": "electronics", "price": 4999, "brand": "Realme", "stock": 42 },
+    { "id": 30, "name": "Samsung Galaxy Buds Live", "category": "accessories", "price": 9999, "brand": "Samsung", "stock": 18 },
+    { "id": 31, "name": "Apple iPhone 13", "category": "mobile", "price": 62999, "brand": "Apple", "stock": 22 },
+    { "id": 32, "name": "Samsung Galaxy A54", "category": "mobile", "price": 38999, "brand": "Samsung", "stock": 34 },
+    { "id": 33, "name": "OnePlus 11R", "category": "mobile", "price": 39999, "brand": "OnePlus", "stock": 28 },
+    { "id": 34, "name": "Realme Narzo 60", "category": "mobile", "price": 17999, "brand": "Realme", "stock": 55 },
+    { "id": 35, "name": "Xiaomi Poco X5", "category": "mobile", "price": 19999, "brand": "Xiaomi", "stock": 47 },
+    
+    { "id": 36, "name": "Apple MacBook Pro 14", "category": "laptop", "price": 179999, "brand": "Apple", "stock": 8 },
+    { "id": 37, "name": "HP Victus Gaming Laptop", "category": "laptop", "price": 84999, "brand": "HP", "stock": 14 },
+    { "id": 38, "name": "Dell XPS 13", "category": "laptop", "price": 119999, "brand": "Dell", "stock": 10 },
+    { "id": 39, "name": "Asus ROG Strix G15", "category": "laptop", "price": 109999, "brand": "Asus", "stock": 12 },
+    { "id": 40, "name": "Lenovo IdeaPad Slim 5", "category": "laptop", "price": 57999, "brand": "Lenovo", "stock": 20 },
+    
+    { "id": 41, "name": "Apple AirPods 3rd Gen", "category": "accessories", "price": 18999, "brand": "Apple", "stock": 26 },
+    { "id": 42, "name": "Samsung 25W Fast Charger", "category": "accessories", "price": 1499, "brand": "Samsung", "stock": 90 },
+    { "id": 43, "name": "Boat Airdopes 141", "category": "accessories", "price": 1299, "brand": "Boat", "stock": 120 },
+    { "id": 44, "name": "JBL Tune 760NC", "category": "accessories", "price": 7999, "brand": "JBL", "stock": 32 },
+    { "id": 45, "name": "Sony WH-1000XM4", "category": "accessories", "price": 24999, "brand": "Sony", "stock": 11 },
+    
+    { "id": 46, "name": "Samsung 55 QLED Smart TV", "category": "electronics", "price": 74999, "brand": "Samsung", "stock": 9 },
+    { "id": 47, "name": "LG 1.5 Ton Inverter AC", "category": "electronics", "price": 45999, "brand": "LG", "stock": 13 },
+    { "id": 48, "name": "Sony 4K Action Camera", "category": "electronics", "price": 28999, "brand": "Sony", "stock": 16 },
+    { "id": 49, "name": "Philips Air Fryer", "category": "electronics", "price": 9999, "brand": "Philips", "stock": 24 },
+    { "id": 50, "name": "Mi Smart Home Camera", "category": "electronics", "price": 3499, "brand": "Xiaomi", "stock": 38 },
+    
+    { "id": 51, "name": "Nike Air Max Running Shoes", "category": "footwear", "price": 8999, "brand": "Nike", "stock": 27 },
+    { "id": 52, "name": "Adidas Originals Sneakers", "category": "footwear", "price": 6999, "brand": "Adidas", "stock": 31 },
+    { "id": 53, "name": "Puma Smash V2", "category": "footwear", "price": 4499, "brand": "Puma", "stock": 42 },
+    
+    { "id": 54, "name": "US Polo Cotton Shirt", "category": "fashion", "price": 1999, "brand": "US Polo", "stock": 64 },
+    { "id": 55, "name": "Allen Solly Formal Trousers", "category": "fashion", "price": 2799, "brand": "Allen Solly", "stock": 39 },
+    { "id": 56, "name": "Roadster Hoodie", "category": "fashion", "price": 1599, "brand": "Roadster", "stock": 58 },
+    
+    { "id": 57, "name": "Prestige Induction Cooktop", "category": "kitchen", "price": 3199, "brand": "Prestige", "stock": 41 },
+    { "id": 58, "name": "Butterfly Gas Stove 3 Burner", "category": "kitchen", "price": 4599, "brand": "Butterfly", "stock": 22 },
+    
+    { "id": 59, "name": "Urban Ladder Coffee Table", "category": "home", "price": 6999, "brand": "Urban Ladder", "stock": 15 },
+    { "id": 60, "name": "Home Centre Table Lamp", "category": "home", "price": 1799, "brand": "Home Centre", "stock": 36 },
+    
+    { "id": 61, "name": "Nivia Storm Football", "category": "sports", "price": 999, "brand": "Nivia", "stock": 52 },
+    { "id": 62, "name": "SG Cricket Bat Kashmir Willow", "category": "sports", "price": 2499, "brand": "SG", "stock": 21 },
+    
+    { "id": 63, "name": "Atomic Habits Book", "category": "books", "price": 499, "brand": "Penguin", "stock": 110 },
+    { "id": 64, "name": "Clean Code Book", "category": "books", "price": 899, "brand": "Pearson", "stock": 47 },
+    
+    { "id": 65, "name": "Apple Magic Mouse", "category": "accessories", "price": 7999, "brand": "Apple", "stock": 19 },
+    { "id": 66, "name": "Logitech MX Master 3", "category": "accessories", "price": 9999, "brand": "Logitech", "stock": 23 },
+    { "id": 67, "name": "Sandisk 1TB External SSD", "category": "electronics", "price": 11999, "brand": "Sandisk", "stock": 18 },
+    { "id": 68, "name": "Canon EOS 1500D DSLR", "category": "electronics", "price": 36999, "brand": "Canon", "stock": 14 },
+    { "id": 69, "name": "Godrej Single Door Refrigerator", "category": "electronics", "price": 15999, "brand": "Godrej", "stock": 20 },
+    { "id": 70, "name": "Voltas Air Cooler", "category": "electronics", "price": 8999, "brand": "Voltas", "stock": 26 },
+    
+    { "id": 71, "name": "Reebok Training Shoes", "category": "footwear", "price": 5299, "brand": "Reebok", "stock": 34 },
+    { "id": 72, "name": "Woodland Leather Boots", "category": "footwear", "price": 7999, "brand": "Woodland", "stock": 17 },
+    
+    { "id": 73, "name": "FabIndia Kurta Set", "category": "fashion", "price": 3499, "brand": "FabIndia", "stock": 29 },
+    { "id": 74, "name": "Biba Women's Dress", "category": "fashion", "price": 2999, "brand": "Biba", "stock": 33 },
+    
+    { "id": 75, "name": "Cello Water Bottle Set", "category": "home", "price": 699, "brand": "Cello", "stock": 85 },
+    { "id": 76, "name": "Milton Lunch Box", "category": "home", "price": 899, "brand": "Milton", "stock": 73 },
+    
+    { "id": 77, "name": "Yonex Badminton Shoes", "category": "sports", "price": 4499, "brand": "Yonex", "stock": 25 },
+    { "id": 78, "name": "Cosco Table Tennis Bat", "category": "sports", "price": 1299, "brand": "Cosco", "stock": 41 },
+
+    { "id": 79, "name": "Think Like a Monk Book", "category": "books", "price": 599, "brand": "HarperCollins", "stock": 67 },
+    { "id": 80, "name": "Deep Learning with Python", "category": "books", "price": 999, "brand": "Manning", "stock": 38 },
+    
+    { "id": 81, "name": "Apple iPad 10th Gen", "category": "electronics", "price": 44999, "brand": "Apple", "stock": 16 },
+    { "id": 82, "name": "Samsung Galaxy Tab S8", "category": "electronics", "price": 57999, "brand": "Samsung", "stock": 11 },
+    { "id": 83, "name": "Amazon Echo Dot 5th Gen", "category": "electronics", "price": 4499, "brand": "Amazon", "stock": 58 },
+    { "id": 84, "name": "Google Chromecast", "category": "electronics", "price": 5999, "brand": "Google", "stock": 27 },
+    { "id": 85, "name": "Apple Watch Series 8", "category": "electronics", "price": 41999, "brand": "Apple", "stock": 14 },
+    
+    { "id": 86, "name": "Boat Stone 1200 Speaker", "category": "electronics", "price": 3999, "brand": "Boat", "stock": 46 },
+    { "id": 87, "name": "HP Wireless Keyboard Mouse Combo", "category": "accessories", "price": 1999, "brand": "HP", "stock": 52 },
+    { "id": 88, "name": "Logitech C920 Webcam", "category": "accessories", "price": 6999, "brand": "Logitech", "stock": 21 },
+    { "id": 89, "name": "Apple USB-C Adapter", "category": "accessories", "price": 1899, "brand": "Apple", "stock": 74 },
+    { "id": 90, "name": "Samsung T7 Portable SSD", "category": "electronics", "price": 10499, "brand": "Samsung", "stock": 19 },
+    
+    { "id": 91, "name": "Noise ColorFit Pro 4", "category": "electronics", "price": 3499, "brand": "Noise", "stock": 64 },
+    { "id": 92, "name": "Fire-Boltt Ninja Smartwatch", "category": "electronics", "price": 2999, "brand": "Fire-Boltt", "stock": 71 },
+    
+    { "id": 93, "name": "Decathlon Yoga Mat", "category": "sports", "price": 1299, "brand": "Decathlon", "stock": 57 },
+    { "id": 94, "name": "Strauss Dumbbell Set", "category": "sports", "price": 2499, "brand": "Strauss", "stock": 22 },
+    
+    { "id": 95, "name": "Classmate Notebook Pack", "category": "books", "price": 499, "brand": "Classmate", "stock": 120 },
+    { "id": 96, "name": "Oxford English Dictionary", "category": "books", "price": 1299, "brand": "Oxford", "stock": 14 },
+    
+    { "id": 97, "name": "Apple Pencil 2nd Gen", "category": "accessories", "price": 11999, "brand": "Apple", "stock": 18 },
+    { "id": 98, "name": "Samsung S Pen", "category": "accessories", "price": 2999, "brand": "Samsung", "stock": 29 },
+    { "id": 99, "name": "Anker PowerLine USB Cable", "category": "accessories", "price": 999, "brand": "Anker", "stock": 83 },
+    { "id": 100, "name": "Belkin 65W Fast Charger", "category": "accessories", "price": 3999, "brand": "Belkin", "stock": 24 },
+    
+    { "id": 101, "name": "Samsung Galaxy M34", "category": "mobile", "price": 18999, "brand": "Samsung", "stock": 49 },
+    { "id": 102, "name": "Realme C55", "category": "mobile", "price": 15999, "brand": "Realme", "stock": 66 },
+    { "id": 103, "name": "iQOO Neo 7", "category": "mobile", "price": 29999, "brand": "iQOO", "stock": 27 },
+    { "id": 104, "name": "Motorola Edge 40", "category": "mobile", "price": 26999, "brand": "Motorola", "stock": 35 },
+    
+    { "id": 105, "name": "Asus VivoBook 14", "category": "laptop", "price": 49999, "brand": "Asus", "stock": 21 },
+    { "id": 106, "name": "Acer Aspire 7", "category": "laptop", "price": 61999, "brand": "Acer", "stock": 18 },
+    { "id": 107, "name": "MSI GF63 Gaming Laptop", "category": "laptop", "price": 72999, "brand": "MSI", "stock": 13 },
+    
+    { "id": 108, "name": "Nike Dri-FIT Sports T-Shirt", "category": "fashion", "price": 1799, "brand": "Nike", "stock": 44 },
+    { "id": 109, "name": "Adidas Track Pants", "category": "fashion", "price": 2499, "brand": "Adidas", "stock": 36 },
+    
+    { "id": 110, "name": "Godrej Interio Office Chair", "category": "home", "price": 7999, "brand": "Godrej", "stock": 17 },
+    { "id": 111, "name": "Nilkamal Plastic Stool", "category": "home", "price": 599, "brand": "Nilkamal", "stock": 92 },
+    
+    { "id": 112, "name": "Samsung Microwave Oven", "category": "kitchen", "price": 8999, "brand": "Samsung", "stock": 19 },
+    { "id": 113, "name": "IFB Front Load Washing Machine", "category": "electronics", "price": 34999, "brand": "IFB", "stock": 11 },
+    
+    { "id": 114, "name": "Casio Digital Watch", "category": "accessories", "price": 1999, "brand": "Casio", "stock": 61 },
+    { "id": 115, "name": "Titan Analog Watch", "category": "accessories", "price": 3499, "brand": "Titan", "stock": 28 },
+    
+    { "id": 116, "name": "Parker Vector Pen Set", "category": "books", "price": 899, "brand": "Parker", "stock": 48 },
+    { "id": 117, "name": "Camlin Geometry Box", "category": "books", "price": 299, "brand": "Camlin", "stock": 85 },
+    
+    { "id": 118, "name": "Apple HomePod Mini", "category": "electronics", "price": 9999, "brand": "Apple", "stock": 20 },
+    { "id": 119, "name": "Samsung Soundbar T400", "category": "electronics", "price": 8999, "brand": "Samsung", "stock": 23 },
+    
+    { "id": 120, "name": "Decathlon Trekking Backpack", "category": "sports", "price": 2799, "brand": "Decathlon", "stock": 34 },
+    
+    { "id": 121, "name": "HP DeskJet Ink Printer", "category": "electronics", "price": 6499, "brand": "HP", "stock": 16 },
+    { "id": 122, "name": "Epson EcoTank Printer", "category": "electronics", "price": 13499, "brand": "Epson", "stock": 9 },
+    
+    { "id": 123, "name": "Apple Lightning Cable", "category": "accessories", "price": 1999, "brand": "Apple", "stock": 72 },
+    { "id": 124, "name": "Mi Power Bank 20000mAh", "category": "accessories", "price": 2199, "brand": "Xiaomi", "stock": 54 },
+    
+    { "id": 125, "name": "Sony PlayStation 5", "category": "electronics", "price": 49999, "brand": "Sony", "stock": 6 },
+    { "id": 126, "name": "Xbox Series S", "category": "electronics", "price": 34999, "brand": "Microsoft", "stock": 8 },
+    
+    { "id": 127, "name": "Nintendo Switch OLED", "category": "electronics", "price": 32999, "brand": "Nintendo", "stock": 10 },
+    { "id": 128, "name": "Sony DualSense Controller", "category": "accessories", "price": 5999, "brand": "Sony", "stock": 19 },
+    
+    { "id": 129, "name": "Amazon Kindle Paperwhite", "category": "electronics", "price": 13999, "brand": "Amazon", "stock": 14 },
+    { "id": 130, "name": "Fitbit Charge 5", "category": "electronics", "price": 14999, "brand": "Fitbit", "stock": 21 }
+  ]
+}
